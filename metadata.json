@@ -1,0 +1,6 @@
+{
+  "name": "LUDOVERSE 2026",
+  "description": "ROLL. PLAY. CONNECT. DOMINATE. Next-generation multiplayer Ludo, 6-Player Ludo, Snakes & Ladders, tournaments, 3D dice skins, and real-time voice chat.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
